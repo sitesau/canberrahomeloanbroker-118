@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1042,
+  "structure": "umbrella",
+  "slug": "canberrahomeloanbroker-118",
+  "project": "mortgage-brokers-canberra-refinancing-70ff0afdfc5caa7e0c85cdf84",
+  "parent_t1_ref": "canberrahomeloanbroker-159",
+  "node_role": "feeder",
+  "money_target": "canberrahomeloanbroker.com.au",
+  "primary_kw": "mortgage brokers canberra refinancing",
+  "intended_url": "https://sitesau.github.io/canberrahomeloanbroker-118/",
+  "tier": "T2",
+  "writeback_nonce": "2f77a0cc1d2c7c91",
+  "links": [
+    {
+      "target_url": "https://aumedia.neocities.org/mortgage-brokers-canberra-documents-needed-99038e3b29662bd362a2/",
+      "anchor": "a guide to mortgage brokers canberra documents needed",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "partial"
+    }
+  ]
+}
